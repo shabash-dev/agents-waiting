@@ -80,4 +80,4 @@ MIT
 
 ---
 
-I make Shabash, a free git client for coding agents on the Mac: one list of every Claude Code, Codex and Cursor chat, waiting ones first, a checklist per task and your team's standards on every agent. https://shaba.sh/?utm_source=github&utm_medium=e2&utm_campaign=agents-waiting
+I'm building Shabash, a free git client for coding agents on the Mac: one list of every Claude Code, Codex and Cursor chat, waiting ones first, a checklist per task and your team's standards on every agent. https://shaba.sh/?utm_source=github&utm_medium=e2&utm_campaign=agents-waiting
